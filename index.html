@@ -35,18 +35,20 @@
               <a href="index.html">Home</a>
             </li>
             <li>
-              <a href="#">About Us</a>
+              <a href="about.html">About Us</a>
             </li>
             <li>
-              <a href="#">Blog</a>
+              <a href="blog.html">Blog</a>
             </li>
             <li>
-              <a class="btn" href="#"> <i class="fas fa-user"></i> Log In </a>
+              <a class="btn" href="login.html">
+                <i class="fas fa-user"></i> Log In
+              </a>
             </li>
           </ul>
         </div>
         <!-- Hamburger Button -->
-        <button class="hamburger-button">
+        <button class="hamburger-button" aria-label="Toggle Menu">
           <div class="hamburger-line"></div>
           <div class="hamburger-line"></div>
           <div class="hamburger-line"></div>
@@ -57,18 +59,21 @@
               <a href="index.html">Home</a>
             </li>
             <li>
-              <a href="#">About Us</a>
+              <a href="about.html">About Us</a>
             </li>
             <li>
-              <a href="#">Blog</a>
+              <a href="blog.html">Blog</a>
             </li>
             <li>
-              <a class="btn" href="#"> <i class="fas fa-user"></i> Log In </a>
+              <a class="btn" href="login.html">
+                <i class="fas fa-user"></i> Log In
+              </a>
             </li>
           </ul>
         </div>
       </div>
     </nav>
+
     <!-- Hero -->
     <section class="hero">
       <div class="container">
@@ -81,14 +86,17 @@
             one-stop-shop startup growth tool.
           </p>
           <div class="hero-buttons">
-            <a href="#" class="btn btn-primary">Get Started</a>
-            <a href="#" class="btn"><i class="fas fa-laptop"></i> Book a Demo</a>
+            <a href="#pricing" class="btn btn-primary">Get Started</a>
+            <a href="login.html" class="btn">
+              <i class="fas fa-laptop"></i> Book a Demo
+            </a>
           </div>
         </div>
       </div>
     </section>
+
     <!-- Video Section -->
-    <!-- <section class="video bg-black">
+    <section class="video bg-black">
       <div class="container-sm">
         <h2 class="video-heading text-xl text-center">
           See how it works and get started in less than 2 minutes
@@ -102,12 +110,13 @@
             />
           </a>
 
-          <a href="#" class="btn btn-primary">Get Started</a>
+          <a href="#pricing" class="btn btn-primary">Get Started</a>
         </div>
       </div>
-    </section> -->
+    </section>
+
     <!-- Testimonials -->
-    <section class="testimonials bg-dark">
+    <section id="testimonials" class="testimonials bg-dark">
       <div class="container">
         <h3 class="testimonials-heading text-xl">
           Don't just take our word for it, see the success stories from
@@ -129,7 +138,7 @@
               “As a small business owner, it's important to have a tool that can
               help me keep track of everything. The Growth app has been a
               lifesaver for me, allowing me to manage my contacts, schedule
-              appointments, and track progress all in one place..”
+              appointments, and track progress all in one place.”
             </p>
 
             <p>Johnathan Lee</p>
@@ -151,16 +160,16 @@
     </section>
 
     <!-- Pricing -->
-    <!-- <section class="pricing">
+    <section id="pricing" class="pricing">
       <div class="container-sm">
         <h3 class="pricing-heading text-xl text-center">Pricing</h3>
         <p class="pricing-subheading text-md text-center">
           Start free and scale while you grow. No hidden fees. Unlimited users
           for free.
         </p>
-        <div class="pricing-grid"> -->
+        <div class="pricing-grid">
           <!-- Pricing Card 1 -->
-          <!-- <div class="card bg-light">
+          <div class="card bg-light">
             <div class="pricing-card-header">
               <h4 class="pricing-heading text-xl">Simple</h4>
               <p class="pricing-card-subheading">
@@ -184,12 +193,14 @@
                   of tasks
                 </li>
               </ul>
-              <a href="#" class="btn btn-primary btn-block">Get Started</a>
+              <a href="login.html" class="btn btn-primary btn-block">
+                Get Started
+              </a>
             </div>
-          </div> -->
+          </div>
 
           <!-- Pricing Card 2 -->
-          <!-- <div class="card bg-black">
+          <div class="card bg-black">
             <div class="pricing-card-header">
               <h4 class="pricing-card-heading text-xl">Premium</h4>
               <p class="pricing-card-subheading">
@@ -207,7 +218,9 @@
                 <li><i class="fas fa-check"></i>Data visualization</li>
                 <li><i class="fas fa-check"></i>Schedule appointments</li>
               </ul>
-              <a href="#" class="btn btn-primary btn-block">Get Started</a>
+              <a href="login.html" class="btn btn-primary btn-block">
+                Get Started
+              </a>
             </div>
           </div>
         </div>
@@ -216,19 +229,19 @@
           added at checkout.
         </p>
       </div>
-    </section> -->
+    </section>
 
     <!-- FAQ -->
     <section class="faq bg-light">
       <div class="container-sm">
         <h3 class="text-xl text-center">Frequently Asked Questions</h3>
         <ul class="faq-menu">
-          <li class="active">All</li>
-          <li>Getting Started</li>
-          <li>Pricing</li>
+          <li class="active" data-filter="all">All</li>
+          <li data-filter="getting-started">Getting Started</li>
+          <li data-filter="pricing">Pricing</li>
         </ul>
         <div class="faq-content">
-          <div class="faq-group">
+          <div class="faq-group" data-category="getting-started">
             <div class="faq-group-header">
               <h4 class="text-md">
                 How does the contact management feature help me keep track of
@@ -239,12 +252,12 @@
             <div class="faq-group-body open">
               <p>
                 Keep track of your contacts, gain valuable insights, analyse
-                live data and performance metrics.
+                live data and performance metrics in one centralized workspace.
               </p>
             </div>
           </div>
 
-          <div class="faq-group">
+          <div class="faq-group" data-category="getting-started">
             <div class="faq-group-header">
               <h4 class="text-md">
                 Can I customize the dashboards and reporting feature to display
@@ -254,14 +267,14 @@
             </div>
             <div class="faq-group-body">
               <p>
-                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ad
-                culpa enim blanditiis rem ipsum aliquam, unde iste fugit
-                praesentium eos?
+                Yes. You can drag, drop, and filter custom widgets to highlight
+                revenue, task velocity, and client engagement metrics tailored
+                to your startup.
               </p>
             </div>
           </div>
 
-          <div class="faq-group">
+          <div class="faq-group" data-category="getting-started">
             <div class="faq-group-header">
               <h4 class="text-md">
                 How does the task management feature help me delegate tasks to
@@ -271,14 +284,13 @@
             </div>
             <div class="faq-group-body">
               <p>
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-                Incidunt, a! Quaerat, voluptatum. Animi molestias ex quasi
-                explicabo minima perferendis commodi.
+                Assign owners, set priority deadlines, and monitor real-time
+                status boards so everyone knows what needs to be delivered next.
               </p>
             </div>
           </div>
 
-          <div class="faq-group">
+          <div class="faq-group" data-category="getting-started">
             <div class="faq-group-header">
               <h4 class="text-md">
                 Can I collaborate with my team in real-time using all tools?
@@ -287,28 +299,26 @@
             </div>
             <div class="faq-group-body">
               <p>
-                Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-                Obcaecati doloremque assumenda aut dolorem recusandae quibusdam
-                aliquid. Repellat animi quam vitae.
+                Absolutely. Live cursors, instant comments, and shared project
+                boards keep your whole team synced without switching apps.
               </p>
             </div>
           </div>
 
-          <div class="faq-group">
+          <div class="faq-group" data-category="pricing">
             <div class="faq-group-header">
               <h4 class="text-md">Is the app available on all devices?</h4>
               <i class="fas fa-plus"></i>
             </div>
             <div class="faq-group-body">
               <p>
-                Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-                Obcaecati doloremque assumenda aut dolorem recusandae quibusdam
-                aliquid. Repellat animi quam vitae.
+                Yes, Growth App works seamlessly across desktop, tablet, and
+                mobile browsers with automatic cloud sync on both plans.
               </p>
             </div>
           </div>
 
-          <div class="faq-group">
+          <div class="faq-group" data-category="pricing">
             <div class="faq-group-header">
               <h4 class="text-md">
                 How does the app help me stay compliant when working with
@@ -318,9 +328,9 @@
             </div>
             <div class="faq-group-body">
               <p>
-                Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-                Obcaecati doloremque assumenda aut dolorem recusandae quibusdam
-                aliquid. Repellat animi quam vitae.
+                Built-in role permissions, activity logs, and contract
+                templates ensure external collaborators only access what they
+                need.
               </p>
             </div>
           </div>
@@ -343,36 +353,41 @@
                 the next level.
               </p>
               <form>
-                <input type="email" id="email" placeholder="Enter your email" />
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="Enter your email"
+                  required
+                />
                 <button type="submit" class="btn btn-primary btn-block">
                   Subscribe
                 </button>
               </form>
             </div>
-            <i class="fab fa-linkedin"></i>
-            <i class="fab fa-twitter"></i>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
           </div>
           <div>
             <h4>Company</h4>
             <ul>
-              <li><a href="#">About Us</a></li>
-              <li><a href="#">Our Process</a></li>
-              <li><a href="#">Join Our Team</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="index.html#pricing">Our Process</a></li>
+              <li><a href="about.html">Join Our Team</a></li>
             </ul>
           </div>
           <div>
             <h4>Resources</h4>
             <ul>
-              <li><a href="#">News</a></li>
-              <li><a href="#">Research</a></li>
-              <li><a href="#">Recent Projects</a></li>
+              <li><a href="blog.html">News</a></li>
+              <li><a href="blog.html">Research</a></li>
+              <li><a href="index.html#testimonials">Recent Projects</a></li>
             </ul>
           </div>
           <div>
             <h4>Contact</h4>
             <ul>
               <li>
-                <a href="#">hello@growthapp.com</a>
+                <a href="mailto:hello@growthapp.com">hello@growthapp.com</a>
               </li>
             </ul>
           </div>
